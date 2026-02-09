@@ -1,0 +1,51 @@
+1000001-Liam Johnson-742 Pine Street Seattle WA-45.7
+1000002-Olivia Smith-18 Lakeview Drive Austin TX-120.5
+1000003-Noah Brown-905 Hillcrest Ave Denver CO-12.4
+1000004-Emma Davis-332 Oak Lane Portland OR-88.9
+1000005-William Miller-77 River Road Albany NY-230.1
+1000006-Ava Wilson-64 Sunset Blvd Miami FL-54.0
+1000007-James Moore-812 Cedar Court Columbus OH-17.8
+1000008-Sophia Taylor-129 Park Avenue Boston MA-199.6
+1000009-Benjamin Anderson-501 Maple Street Boise ID-0.9
+1000010-Isabella Thomas-230 Highland Road Phoenix AZ-76.3
+1000011-Lucas Jackson-91 Willow Way Raleigh NC-143.2
+1000012-Mia White-415 Brookside Drive Madison WI-62.7
+1000013-Henry Harris-320 Spruce Street Fargo ND-208.4
+1000014-Charlotte Martin-88 Meadow Lane Omaha NE-11.0
+1000015-Alexander Thompson-710 Cherry Ave Sacramento CA-94.5
+1000016-Amelia Garcia-550 Ridge Road San Antonio TX-38.6
+1000017-Michael Martinez-999 Elm Street Tucson AZ-174.3
+1000018-Harper Robinson-100 Valley View Reno NV-21.5
+1000019-Daniel Clark-67 Birch Road Louisville KY-247.9
+1000020-Evelyn Rodriguez-830 Forest Lane Orlando FL-66.2
+1000021-Matthew Lewis-22 Harbor Street San Diego CA-130.0
+1000022-Abigail Lee-470 King Street Chicago IL-73.4
+1000023-Joseph Walker-180 Summit Ave Salt Lake City UT-5.5
+1000024-Emily Hall-355 Riverbend Drive Nashville TN-160.8
+1000025-David Allen-412 Adams Street Dallas TX-29.9
+1000026-Elizabeth Young-78 Lincoln Road Providence RI-95.7
+1000027-Andrew Hernandez-205 Jackson Lane El Paso TX-14.1
+1000028-Sofia King-611 Monroe Street Tampa FL-210.3
+1000029-Joshua Wright-920 Aspen Court Boulder CO-48.8
+1000030-Avery Lopez-333 Sunrise Blvd Los Angeles CA-187.0
+1000031-Christopher Hill-75 Market Street Newark NJ-59.6
+1000032-Ella Scott-290 Oakwood Drive Minneapolis MN-122.2
+1000033-Anthony Green-860 Pinecrest Ave Spokane WA-9.7
+1000034-Scarlett Adams-140 Lake Shore Drive Cleveland OH-225.4
+1000035-Mark Baker-58 Country Road Des Moines IA-31.6
+1000036-Grace Nelson-444 College Street Ann Arbor MI-145.9
+1000037-Steven Carter-39 Hill Street Charleston SC-84.1
+1000038-Chloe Mitchell-810 River Street Savannah GA-203.5
+1000039-Paul Perez-63 Walnut Ave Fresno CA-2.3
+1000040-Victoria Roberts-507 Broadway Street New York NY-111.1
+1000041-Kevin Turner-720 Harbor Lane Baltimore MD-56.4
+1000042-Lily Phillips-65 Orchard Drive Buffalo NY-168.7
+1000043-Brian Campbell-990 West Street Kansas City MO-70.0
+1000044-Hannah Parker-214 Valley Road San Jose CA-241.6
+1000045-Jason Evans-330 Hilltop Drive Las Vegas NV-18.2
+1000046-Zoe Edwards-415 River Park Way Cincinnati OH-134.9
+1000047-Eric Collins-102 Center Street Indianapolis IN-27.5
+1000048-Natalie Stewart-888 Lakeside Blvd Orlando FL-155.3
+1000049-Adam Sanchez-73 Garden Road Albuquerque NM-90.8
+1000050-Leah Morris-560 Greenfield Ave Pittsburgh PA-49.0
+1000051-Mohammad-ABCdasd-42.1
